@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <strong>
+    <title>DannaBakery.com</title>
+  </strong>
+
+  <link rel="stylesheet" href="sacala/style.css">
+<img src="sacala/imagen.png" alt=" ">
+<video src="sacala/video.mp4" controls></video>
+
+</head>
+<style>
+  .marco-estetico {
+    border: 3px solid #f4a261;
+    /* borde en color cálido (puede ser naranja/rojo suave) */
+    border-radius: 20px;
+    /* esquinas redondeadas */
+    padding: 5px;
+    /* espacio entre borde e imagen */
+    background-color: #f4a261;
+    /* fondo blanco detrás de la foto */
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    /* sombra suave */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  /* efecto hover para hacerlo más dinámico */
+  .marco-estetico:hover {
+    transform: scale(1.03);
+    /* hace zoom suave */
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.3);
+  }
+</style>
+<style>
+  body {
+    background-image: url("sacala/ChatGPT\ Image\ 7\ sept\ 2025\,\ 12_55_13\ p.m..png");
+    /* Ruta de la imagen */
+    background-size: cover;
+    /* Hace que la imagen cubra toda la pantalla */
+    background-position: center;
+    /* Centra la imagen */
+    background-repeat: no-repeat;
+    /* Evita que se repita */
+    background-attachment: fixed;
+    height: 50vh;
+    /* Ocupa toda la altura de la ventana */
+    margin: 0;
+    /* Quita márgenes por defecto */
+  }
+</style>
+
+<body>
+
+
+  <!-- Carrito -->
+  <div class="cart">
+    <h2>🛒 Carrito</h2>
+    <ul id="cart-items"></ul>
+    <div class="cart-total" id="cart-total">Total: $0</div>
+  </div>
+
+  <!-- Vinculamos JavaScript -->
+  <script src="sacala/script.js"></script>
+
+</html>
+<header>
+  <h1><strong>DANNA BAKERY</strong></h1>
+  <p>Take Away de sabores artesanales</p>
+</header>
+<section>
+  <h2>¿Quienes somos?</h2>
+  <h4>Somos Danna y Thiago, una pareja que comparte el amor por la cocina, los fermentos naturales y el placer de
+    hornear cosas ricas en casa</h4>
+  <h2>Origen</h2>
+  <h4>
+    <n>Todo comenzo en nuestra cocina, durante una busqueda por volver a lo simple y artesanal Descubrimos la magia de
+      la masa madre y las galletas estilo "New York" crujientes por fuera, suave por dentro y llenas de sabor.
+  </h4>
+  </n>
+  <h4>Creemos en lo hecho con tiempo, paciencia y amor, por eso trabajamos con fermentacion lenta, ingredientes
+    naturales y tecnicas tradicionales que los respetan.</h4>
+  </n>
+  <h4>Gracias por apoyar lo artesanal y elegirnos para acompañar tu mesa, estamos felices de compartir con vos lo que
+    amamos hacer.
+
+
+    <section>
+      <h2>Menu</h2>
+      <ul>
+        <li><strong>Focaccia </strong><em> (Cherrys, Papa y romero, Cebolla morada)</em></li>
+      </ul>
+      <p><em>Fermentada lentamente con masa madre natural, esta focaccia tiene una miga suave, una corteza dorada y un
+          sabor profundo. Elaborada con aceite de oliva extra virgen, sal marina y hierbas frescas, es ideal para
+          acompañar tus comidas, preparar sándwiches o simplemente disfrutarla sola.</p></em>
+      <div class="carousel">
+        <div class="carousel-item active">
+          <img src="sacala/sapo.JPEG.jpeg" class="marco-estetico">
+        </div>
+        <div class="carousel-item">
+          <video autoplay muted loop playsinline class="marco-estetico">
+            <source src="sacala/focaccia.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <button class="prev">⟨</button>
+        <button class="next">⟩</button>
+      </div>
+
+      <button class="btn" onclick="addToCart('Focaccia', 2700)">Añadir ($2700)</button>
+    </section>
+    <section>
+      <ul>
+        <li><strong>Pan Brioche </strong>
+          <p><em>Este brioche combina lo mejor de la panadería clásica francesa con la profundidad de sabor que aporta
+              la fermentación natural. Hecho con masa madre, manteca de calidad, huevos y azúcar justa, su miga es
+              sedosa y su aroma, inconfundible. Ideal para platos dulces o salados: desde un tostón con mermelada
+              hasta un sándwich de autor.</em></p>
+    </section>
+    <div class="carousel">
+      <div class="carousel-item active">
+        <img src="sacala/brioche.jpeg" class="marco-estetico">
+      </div>
+      <div class="carousel-item">
+        <video autoplay muted loop playsinline class="marco-estetico">
+          <source src="sacala/brioche.mp4" type="video/mp4">
+        </video>
+      </div>
+      <button class="prev">⟨</button>
+      <button class="next">⟩</button>
+    </div>
+    <button class="btn" onclick="addToCart('Pan Brioche', 4200)">Añadir ($4200)</button>
+    <section><br>
+      <ul>
+        <li><strong>Pan integral de molde</strong>
+          <p><em>Hecho con harina 100% integral, fermentado lentamente con masa madre natural y enriquecido con una
+              mezcla de semillas (girasol, chía, lino y sésamo), este pan es una opción nutritiva, sabrosa y de alta
+              digestibilidad. De miga suave, húmeda y con un sabor profundo a cereal, es ideal para tostadas,
+              sándwiches o acompañar cualquier comida del día.</em></p>
+    </section>
+    <div class="carousel">
+      <div class="carousel-item active">
+        <img src="sacala/integral.jpeg" class="marco-estetico">
+      </div>
+      <div class="carousel-item">
+        <video autoplay muted loop playsinline class="marco-estetico">
+          <source src="sacala/panintegral.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <button class="prev">⟨</button>
+      <button class="next">⟩</button>
+    </div><button class="btn" onclick="addToCart('Pan Integral de Molde', 4000)">Añadir ($4000)</button>
+
+    <section>
+      <h2>Hace tu pedido</h2>
+      <p>Pedidos por WhatsApp o en el local.</p><a class=\"button\" href=\"https://wa.me/1234567890\" target=\"_blank\">
+        Pedir por WhatsApp</a>
+    </section>
+    <section>
+           <h2>Contacto</h2>
+      <p> Villa Devoto <br>Se toman pedidos Lun a Sab de 8 a 18 hs<br> 11 3778-7803 <br> dannabakery@gmail.com</p>
+    </section>
+    <footer>&copy; 2025 <strong>Danna bakery </strong> - Todos los derechos reservados</footer>
+
+    <script>
+      let currentSlide = 0; // Variable para llevar el control de la diapositiva activa
+      const items = document.querySelectorAll('.carousel-item'); // Seleccionamos todos los elementos del carrusel
+
+      // Función para mover las diapositivas
+      function moveSlide(button, direction) {
+        // Cambiar la diapositiva activa
+        items[currentSlide].classList.remove('active'); // Quitamos la clase 'active' de la diapositiva actual
+        currentSlide = (currentSlide + direction + items.length) % items.length; // Calculamos la nueva diapositiva activa
+        items[currentSlide].classList.add('active'); // Añadimos la clase 'active' a la nueva diapositiva
+
+        // Opcional: Deshabilitar los botones si estamos en el primer o último slide
+        document.querySelector('.prev').disabled = currentSlide === 0;
+        document.querySelector('.next').disabled = currentSlide === items.length - 1;
+      }
+
+      // Inicializar el carrusel para que empiece con la primera diapositiva activa
+      document.addEventListener('DOMContentLoaded', function () {
+        items[currentSlide].classList.add('active');
+      });
+    </script>
+    </body>
+
+    </html>
